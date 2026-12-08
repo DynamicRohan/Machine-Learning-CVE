@@ -1,0 +1,76 @@
+run,classifier,kernel,test_size,method,accuracy,weighted_precision,weighted_recall,weighted_f1,seconds
+AdaBoost_cosine_test0.2,AdaBoost,cosine,0.2,exact (full data),0.8974,0.8783,0.8974,0.8769,33
+AdaBoost_cosine_test0.4,AdaBoost,cosine,0.4,exact (full data),0.8968,0.8776,0.8968,0.8763,25
+AdaBoost_cosine_test0.6,AdaBoost,cosine,0.6,exact (full data),0.8969,0.8788,0.8969,0.8767,19
+AdaBoost_linear_test0.2,AdaBoost,linear,0.2,exact (full data),0.8857,0.8576,0.8857,0.867,26
+AdaBoost_linear_test0.4,AdaBoost,linear,0.4,exact (full data),0.8877,0.8604,0.8877,0.8687,26
+AdaBoost_linear_test0.6,AdaBoost,linear,0.6,exact (full data),0.8781,0.8484,0.8781,0.8601,19
+AdaBoost_poly_test0.2,AdaBoost,poly,0.2,subsampled Kernel PCA (m=10000),0.8825,0.8595,0.8825,0.8596,34
+AdaBoost_poly_test0.4,AdaBoost,poly,0.4,subsampled Kernel PCA (m=10000),0.8896,0.865,0.8896,0.8691,25
+AdaBoost_poly_test0.6,AdaBoost,poly,0.6,subsampled Kernel PCA (m=10000),0.8568,0.8234,0.8568,0.8352,20
+AdaBoost_rbf_test0.2,AdaBoost,rbf,0.2,subsampled Kernel PCA (m=10000),0.7836,0.7144,0.7836,0.7332,35
+AdaBoost_rbf_test0.4,AdaBoost,rbf,0.4,subsampled Kernel PCA (m=10000),0.8132,0.7672,0.8132,0.7711,27
+AdaBoost_rbf_test0.6,AdaBoost,rbf,0.6,subsampled Kernel PCA (m=10000),0.807,0.7579,0.807,0.7608,20
+AdaBoost_sigmoid_test0.2,AdaBoost,sigmoid,0.2,subsampled Kernel PCA (m=10000),0.8872,0.8626,0.8872,0.8691,45
+AdaBoost_sigmoid_test0.4,AdaBoost,sigmoid,0.4,subsampled Kernel PCA (m=10000),0.8938,0.8696,0.8938,0.874,39
+AdaBoost_sigmoid_test0.6,AdaBoost,sigmoid,0.6,subsampled Kernel PCA (m=10000),0.8914,0.866,0.8914,0.8718,27
+ElasticNet_cosine_test0.2,ElasticNet,cosine,0.2,exact (full data),0.8745,0.8447,0.8745,0.856,18
+ElasticNet_cosine_test0.4,ElasticNet,cosine,0.4,exact (full data),0.8742,0.8443,0.8742,0.8556,15
+ElasticNet_cosine_test0.6,ElasticNet,cosine,0.6,exact (full data),0.8739,0.8439,0.8739,0.8553,11
+ElasticNet_linear_test0.2,ElasticNet,linear,0.2,exact (full data),0.887,0.8591,0.887,0.8683,1118
+ElasticNet_linear_test0.4,ElasticNet,linear,0.4,exact (full data),0.887,0.8591,0.887,0.8682,721
+ElasticNet_linear_test0.6,ElasticNet,linear,0.6,exact (full data),0.8873,0.8595,0.8873,0.8685,481
+ElasticNet_poly_test0.2,ElasticNet,poly,0.2,subsampled Kernel PCA (m=10000),0.7947,0.6316,0.7947,0.7038,719
+ElasticNet_poly_test0.4,ElasticNet,poly,0.4,subsampled Kernel PCA (m=10000),0.7943,0.6315,0.7943,0.7036,481
+ElasticNet_poly_test0.6,ElasticNet,poly,0.6,subsampled Kernel PCA (m=10000),0.7947,0.6316,0.7947,0.7038,268
+ElasticNet_rbf_test0.2,ElasticNet,rbf,0.2,subsampled Kernel PCA (m=10000),0.7982,0.7396,0.7982,0.7294,13
+ElasticNet_rbf_test0.4,ElasticNet,rbf,0.4,subsampled Kernel PCA (m=10000),0.7983,0.7398,0.7983,0.7294,9
+ElasticNet_rbf_test0.6,ElasticNet,rbf,0.6,subsampled Kernel PCA (m=10000),0.7977,0.7374,0.7977,0.729,6
+ElasticNet_sigmoid_test0.2,ElasticNet,sigmoid,0.2,subsampled Kernel PCA (m=10000),0.8796,0.8499,0.8796,0.8614,22
+ElasticNet_sigmoid_test0.4,ElasticNet,sigmoid,0.4,subsampled Kernel PCA (m=10000),0.8775,0.8477,0.8775,0.8593,16
+ElasticNet_sigmoid_test0.6,ElasticNet,sigmoid,0.6,subsampled Kernel PCA (m=10000),0.8781,0.8483,0.8781,0.8599,8
+LogReg_cosine_test0.2,LogReg,cosine,0.2,exact (full data),0.8744,0.8446,0.8744,0.8559,10
+LogReg_cosine_test0.4,LogReg,cosine,0.4,exact (full data),0.8741,0.8442,0.8741,0.8555,6
+LogReg_cosine_test0.6,LogReg,cosine,0.6,exact (full data),0.8738,0.8438,0.8738,0.8552,5
+LogReg_linear_test0.2,LogReg,linear,0.2,exact (full data),0.887,0.8591,0.887,0.8682,62
+LogReg_linear_test0.4,LogReg,linear,0.4,exact (full data),0.887,0.8591,0.887,0.8682,56
+LogReg_linear_test0.6,LogReg,linear,0.6,exact (full data),0.8873,0.8594,0.8873,0.8684,32
+LogReg_poly_test0.2,LogReg,poly,0.2,subsampled Kernel PCA (m=10000),0.7926,0.6321,0.7926,0.7033,227
+LogReg_poly_test0.4,LogReg,poly,0.4,subsampled Kernel PCA (m=10000),0.7928,0.6333,0.7928,0.7034,118
+LogReg_poly_test0.6,LogReg,poly,0.6,subsampled Kernel PCA (m=10000),0.7947,0.6316,0.7947,0.7038,16
+LogReg_rbf_test0.2,LogReg,rbf,0.2,subsampled Kernel PCA (m=10000),0.7982,0.7395,0.7982,0.7294,10
+LogReg_rbf_test0.4,LogReg,rbf,0.4,subsampled Kernel PCA (m=10000),0.7983,0.7397,0.7983,0.7294,7
+LogReg_rbf_test0.6,LogReg,rbf,0.6,subsampled Kernel PCA (m=10000),0.7978,0.7377,0.7978,0.729,5
+LogReg_sigmoid_test0.2,LogReg,sigmoid,0.2,subsampled Kernel PCA (m=10000),0.8795,0.8498,0.8795,0.8613,19
+LogReg_sigmoid_test0.4,LogReg,sigmoid,0.4,subsampled Kernel PCA (m=10000),0.8775,0.8477,0.8775,0.8593,16
+LogReg_sigmoid_test0.6,LogReg,sigmoid,0.6,subsampled Kernel PCA (m=10000),0.8782,0.8483,0.8782,0.86,7
+MLP_cosine_test0.2,MLP,cosine,0.2,exact (full data),0.9425,0.9364,0.9425,0.936,1482
+MLP_cosine_test0.4,MLP,cosine,0.4,exact (full data),0.947,0.9446,0.947,0.9441,1386
+MLP_cosine_test0.6,MLP,cosine,0.6,exact (full data),0.9273,0.9138,0.9273,0.9184,1406
+MLP_linear_test0.2,MLP,linear,0.2,exact (full data),0.9569,0.9536,0.9569,0.9535,778
+MLP_linear_test0.4,MLP,linear,0.4,exact (full data),0.9471,0.9443,0.9471,0.9435,1190
+MLP_linear_test0.6,MLP,linear,0.6,exact (full data),0.9494,0.9489,0.9494,0.9459,680
+MLP_poly_test0.2,MLP,poly,0.2,subsampled Kernel PCA (m=10000),0.8945,0.8751,0.8945,0.8744,1953
+MLP_poly_test0.4,MLP,poly,0.4,subsampled Kernel PCA (m=10000),0.8867,0.8628,0.8867,0.8669,1543
+MLP_poly_test0.6,MLP,poly,0.6,subsampled Kernel PCA (m=10000),0.8364,0.8264,0.8364,0.7923,1065
+MLP_rbf_test0.2,MLP,rbf,0.2,subsampled Kernel PCA (m=10000),0.8182,0.7848,0.8182,0.7679,2493
+MLP_rbf_test0.4,MLP,rbf,0.4,subsampled Kernel PCA (m=10000),0.8268,0.7995,0.8268,0.7813,1652
+MLP_rbf_test0.6,MLP,rbf,0.6,subsampled Kernel PCA (m=10000),0.824,0.7919,0.824,0.7793,1019
+MLP_sigmoid_test0.2,MLP,sigmoid,0.2,subsampled Kernel PCA (m=10000),0.9373,0.9336,0.9373,0.9339,3148
+MLP_sigmoid_test0.4,MLP,sigmoid,0.4,subsampled Kernel PCA (m=10000),0.9385,0.9351,0.9385,0.9354,1688
+MLP_sigmoid_test0.6,MLP,sigmoid,0.6,subsampled Kernel PCA (m=10000),0.9388,0.9338,0.9388,0.9339,1164
+SVM_cosine_test0.2,SVM,cosine,0.2,exact (full data),0.8952,0.8742,0.8952,0.875,44
+SVM_cosine_test0.4,SVM,cosine,0.4,exact (full data),0.8958,0.8754,0.8958,0.8754,77
+SVM_cosine_test0.6,SVM,cosine,0.6,exact (full data),0.8948,0.8737,0.8948,0.8746,124
+SVM_linear_test0.2,SVM,linear,0.2,exact (full data),0.9012,0.8805,0.9012,0.8814,40
+SVM_linear_test0.4,SVM,linear,0.4,exact (full data),0.8972,0.8739,0.8972,0.8774,78
+SVM_linear_test0.6,SVM,linear,0.6,exact (full data),0.9008,0.8801,0.9008,0.881,115
+SVM_poly_test0.2,SVM,poly,0.2,subsampled Kernel PCA (m=10000),0.7947,0.6316,0.7947,0.7038,64
+SVM_poly_test0.4,SVM,poly,0.4,subsampled Kernel PCA (m=10000),0.7947,0.6316,0.7947,0.7038,124
+SVM_poly_test0.6,SVM,poly,0.6,subsampled Kernel PCA (m=10000),0.7947,0.6316,0.7947,0.7038,184
+SVM_rbf_test0.2,SVM,rbf,0.2,subsampled Kernel PCA (m=10000),0.8003,0.7493,0.8003,0.7303,69
+SVM_rbf_test0.4,SVM,rbf,0.4,subsampled Kernel PCA (m=10000),0.7996,0.7455,0.7996,0.73,136
+SVM_rbf_test0.6,SVM,rbf,0.6,subsampled Kernel PCA (m=10000),0.8006,0.7495,0.8006,0.7316,202
+SVM_sigmoid_test0.2,SVM,sigmoid,0.2,subsampled Kernel PCA (m=10000),0.9039,0.8868,0.9039,0.887,37
+SVM_sigmoid_test0.4,SVM,sigmoid,0.4,subsampled Kernel PCA (m=10000),0.9041,0.8877,0.9041,0.8873,69
+SVM_sigmoid_test0.6,SVM,sigmoid,0.6,subsampled Kernel PCA (m=10000),0.904,0.8871,0.904,0.8872,102
