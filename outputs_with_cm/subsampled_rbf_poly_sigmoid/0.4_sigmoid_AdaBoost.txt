@@ -1,0 +1,51 @@
+RUN: AdaBoost_sigmoid_test0.4   [subsampled Kernel PCA (m=10000 stratified train rows); classifier on full projected train set]   fit+predict time: 39s
+Confusion Matrix:
+
+[[412136      0   3981      0      0      0      0      0      0      0
+       0]
+ [  3770      0    347      0      0      0      0      0      0      0
+       0]
+ [ 36588      0  55841      0      0      0      0      0      0      0
+       0]
+ [  1829      0    371      0      0      0      0      0      0      0
+       0]
+ [  1847      0    472      0      0      0      0      0      0      0
+       0]
+ [  3175      0      0      0      0      0      0      0      0      0
+       0]
+ [     0      0      4      0      0      0      0      0      0      0
+       0]
+ [  2359      0      0      0      0      0      0      0      0      0
+       0]
+ [   603      0      0      0      0      0      0      0      0      0
+       0]
+ [     8      0      0      0      0      0      0      0      0      0
+       0]
+ [   261      0      0      0      0      0      0      0      0      0
+       0]]
+
+Accuracy  : 0.8938
+Precision : 0.8696
+Recall    : 0.8938
+F1 Score  : 0.8740
+
+Classification Report:
+
+                            precision    recall  f1-score   support
+
+                    BENIGN       0.89      0.99      0.94    416117
+             DoS GoldenEye       0.00      0.00      0.00      4117
+                  DoS Hulk       0.92      0.60      0.73     92429
+          DoS Slowhttptest       0.00      0.00      0.00      2200
+             DoS slowloris       0.00      0.00      0.00      2319
+               FTP-Patator       0.00      0.00      0.00      3175
+                Heartbleed       0.00      0.00      0.00         4
+               SSH-Patator       0.00      0.00      0.00      2359
+  Web Attack � Brute Force       0.00      0.00      0.00       603
+Web Attack � Sql Injection       0.00      0.00      0.00         8
+          Web Attack � XSS       0.00      0.00      0.00       261
+
+                  accuracy                           0.89    523592
+                 macro avg       0.16      0.14      0.15    523592
+              weighted avg       0.87      0.89      0.87    523592
+

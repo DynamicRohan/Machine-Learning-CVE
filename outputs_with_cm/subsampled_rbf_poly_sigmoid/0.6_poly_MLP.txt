@@ -1,0 +1,51 @@
+RUN: MLP_poly_test0.6   [subsampled Kernel PCA (m=10000 stratified train rows); classifier on full projected train set]   fit+predict time: 1065s
+Confusion Matrix:
+
+[[620402     10   3756      7      0      0      0      0      0      0
+       0]
+ [  6021     41    114      0      0      0      0      0      0      0
+       0]
+ [102178      0  36466      0      0      0      0      0      0      0
+       0]
+ [  3236      0     63      0      0      0      0      0      0      0
+       0]
+ [  3114      0    364      0      0      0      0      0      0      0
+       0]
+ [  4763      0      0      0      0      0      0      0      0      0
+       0]
+ [     5      0      1      0      0      0      0      0      0      0
+       0]
+ [  3538      0      0      0      0      0      0      0      0      0
+       0]
+ [   904      0      0      0      0      0      0      0      0      0
+       0]
+ [    13      0      0      0      0      0      0      0      0      0
+       0]
+ [   391      0      0      0      0      0      0      0      0      0
+       0]]
+
+Accuracy  : 0.8364
+Precision : 0.8264
+Recall    : 0.8364
+F1 Score  : 0.7923
+
+Classification Report:
+
+                            precision    recall  f1-score   support
+
+                    BENIGN       0.83      0.99      0.91    624175
+             DoS GoldenEye       0.80      0.01      0.01      6176
+                  DoS Hulk       0.89      0.26      0.41    138644
+          DoS Slowhttptest       0.00      0.00      0.00      3299
+             DoS slowloris       0.00      0.00      0.00      3478
+               FTP-Patator       0.00      0.00      0.00      4763
+                Heartbleed       0.00      0.00      0.00         6
+               SSH-Patator       0.00      0.00      0.00      3538
+  Web Attack � Brute Force       0.00      0.00      0.00       904
+Web Attack � Sql Injection       0.00      0.00      0.00        13
+          Web Attack � XSS       0.00      0.00      0.00       391
+
+                  accuracy                           0.84    785387
+                 macro avg       0.23      0.11      0.12    785387
+              weighted avg       0.83      0.84      0.79    785387
+

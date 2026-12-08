@@ -1,0 +1,51 @@
+RUN: ElasticNet_cosine_test0.6   [full training data]   fit+predict time: 11s
+Confusion Matrix:
+
+[[603737      0  20438      0      0      0      0      0      0      0
+       0]
+ [  3960      0   2216      0      0      0      0      0      0      0
+       0]
+ [ 56053      0  82591      0      0      0      0      0      0      0
+       0]
+ [  2998      0    301      0      0      0      0      0      0      0
+       0]
+ [  3430      0     48      0      0      0      0      0      0      0
+       0]
+ [  4763      0      0      0      0      0      0      0      0      0
+       0]
+ [     6      0      0      0      0      0      0      0      0      0
+       0]
+ [  3538      0      0      0      0      0      0      0      0      0
+       0]
+ [   904      0      0      0      0      0      0      0      0      0
+       0]
+ [    13      0      0      0      0      0      0      0      0      0
+       0]
+ [   391      0      0      0      0      0      0      0      0      0
+       0]]
+
+Accuracy  : 0.8739
+Precision : 0.8439
+Recall    : 0.8739
+F1 Score  : 0.8553
+
+Classification Report:
+
+                            precision    recall  f1-score   support
+
+                    BENIGN       0.89      0.97      0.93    624175
+             DoS GoldenEye       0.00      0.00      0.00      6176
+                  DoS Hulk       0.78      0.60      0.68    138644
+          DoS Slowhttptest       0.00      0.00      0.00      3299
+             DoS slowloris       0.00      0.00      0.00      3478
+               FTP-Patator       0.00      0.00      0.00      4763
+                Heartbleed       0.00      0.00      0.00         6
+               SSH-Patator       0.00      0.00      0.00      3538
+  Web Attack � Brute Force       0.00      0.00      0.00       904
+Web Attack � Sql Injection       0.00      0.00      0.00        13
+          Web Attack � XSS       0.00      0.00      0.00       391
+
+                  accuracy                           0.87    785387
+                 macro avg       0.15      0.14      0.15    785387
+              weighted avg       0.84      0.87      0.86    785387
+

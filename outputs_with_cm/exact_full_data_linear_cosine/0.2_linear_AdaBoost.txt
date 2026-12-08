@@ -1,0 +1,51 @@
+RUN: AdaBoost_linear_test0.2   [full training data]   fit+predict time: 26s
+Confusion Matrix:
+
+[[203466      0   4593      0      0      0      0      0      0      0
+       0]
+ [  1778      0    281      0      0      0      0      0      0      0
+       0]
+ [ 17802      0  28413      0      0      0      0      0      0      0
+       0]
+ [   864      0    236      0      0      0      0      0      0      0
+       0]
+ [   897      0    262      0      0      0      0      0      0      0
+       0]
+ [  1588      0      0      0      0      0      0      0      0      0
+       0]
+ [     0      0      2      0      0      0      0      0      0      0
+       0]
+ [  1179      0      0      0      0      0      0      0      0      0
+       0]
+ [   301      0      0      0      0      0      0      0      0      0
+       0]
+ [     4      0      0      0      0      0      0      0      0      0
+       0]
+ [   130      0      0      0      0      0      0      0      0      0
+       0]]
+
+Accuracy  : 0.8857
+Precision : 0.8576
+Recall    : 0.8857
+F1 Score  : 0.8670
+
+Classification Report:
+
+                            precision    recall  f1-score   support
+
+                    BENIGN       0.89      0.98      0.93    208059
+             DoS GoldenEye       0.00      0.00      0.00      2059
+                  DoS Hulk       0.84      0.61      0.71     46215
+          DoS Slowhttptest       0.00      0.00      0.00      1100
+             DoS slowloris       0.00      0.00      0.00      1159
+               FTP-Patator       0.00      0.00      0.00      1588
+                Heartbleed       0.00      0.00      0.00         2
+               SSH-Patator       0.00      0.00      0.00      1179
+  Web Attack � Brute Force       0.00      0.00      0.00       301
+Web Attack � Sql Injection       0.00      0.00      0.00         4
+          Web Attack � XSS       0.00      0.00      0.00       130
+
+                  accuracy                           0.89    261796
+                 macro avg       0.16      0.14      0.15    261796
+              weighted avg       0.86      0.89      0.87    261796
+

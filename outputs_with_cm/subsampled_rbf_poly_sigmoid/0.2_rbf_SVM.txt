@@ -1,0 +1,51 @@
+RUN: SVM_rbf_test0.2   [subsampled Kernel PCA (m=10000 stratified train rows); classifier on full projected train set; SVM trained on stratified 20000 rows]   fit+predict time: 69s
+Confusion Matrix:
+
+[[205824      0   2235      0      0      0      0      0      0      0
+       0]
+ [  2059      0      0      0      0      0      0      0      0      0
+       0]
+ [ 42512      0   3703      0      0      0      0      0      0      0
+       0]
+ [  1100      0      0      0      0      0      0      0      0      0
+       0]
+ [  1159      0      0      0      0      0      0      0      0      0
+       0]
+ [  1584      0      4      0      0      0      0      0      0      0
+       0]
+ [     2      0      0      0      0      0      0      0      0      0
+       0]
+ [  1179      0      0      0      0      0      0      0      0      0
+       0]
+ [   301      0      0      0      0      0      0      0      0      0
+       0]
+ [     4      0      0      0      0      0      0      0      0      0
+       0]
+ [   130      0      0      0      0      0      0      0      0      0
+       0]]
+
+Accuracy  : 0.8003
+Precision : 0.7493
+Recall    : 0.8003
+F1 Score  : 0.7303
+
+Classification Report:
+
+                            precision    recall  f1-score   support
+
+                    BENIGN       0.80      0.99      0.89    208059
+             DoS GoldenEye       0.00      0.00      0.00      2059
+                  DoS Hulk       0.62      0.08      0.14     46215
+          DoS Slowhttptest       0.00      0.00      0.00      1100
+             DoS slowloris       0.00      0.00      0.00      1159
+               FTP-Patator       0.00      0.00      0.00      1588
+                Heartbleed       0.00      0.00      0.00         2
+               SSH-Patator       0.00      0.00      0.00      1179
+  Web Attack � Brute Force       0.00      0.00      0.00       301
+Web Attack � Sql Injection       0.00      0.00      0.00         4
+          Web Attack � XSS       0.00      0.00      0.00       130
+
+                  accuracy                           0.80    261796
+                 macro avg       0.13      0.10      0.09    261796
+              weighted avg       0.75      0.80      0.73    261796
+
