@@ -1,0 +1,48 @@
+RUN: MLP_PCA2_seed1  sklearn 1.6.1  fit 840s predict 0s  seed 1 changes split, PCA and MLP init
+Classes (row/col order): 0=BENIGN; 1=DoS GoldenEye; 2=DoS Hulk; 3=DoS Slowhttptest; 4=DoS slowloris; 5=FTP-Patator; 6=Heartbleed; 7=SSH-Patator; 8=Web Attack � Brute Force; 9=Web Attack � Sql Injection; 10=Web Attack � XSS
+Confusion Matrix:
+[[199741    581   7362    129    179      9      0     53      5      0      0]
+ [   757   1104    192      2      4      0      0      0      0      0      0]
+ [  1000    108  45106      1      0      0      0      0      0      0      0]
+ [   222      2     54    819      3      0      0      0      0      0      0]
+ [   550     21     20      4    564      0      0      0      0      0      0]
+ [   812      0      0      0      0    776      0      0      0      0      0]
+ [     2      0      0      0      0      0      0      0      0      0      0]
+ [   614      0      6      0      0      0      0    559      0      0      0]
+ [   280      0      1      0      0      0      0      0     20      0      0]
+ [     3      0      1      0      0      0      0      0      0      0      0]
+ [   128      0      2      0      0      0      0      0      0      0      0]]
+
+run: MLP_PCA2_seed1
+accuracy: 0.9499
+weighted_precision: 0.9514
+weighted_f1: 0.9486
+macro_precision: 0.6139
+macro_recall: 0.4302
+macro_f1: 0.4763
+balanced_accuracy: 0.4302
+mcc: 0.8560
+fit_seconds: 839.7000
+predict_seconds: 0.4000
+n_iter: 200
+train_rows: 1047182
+note: seed 1 changes split, PCA and MLP init
+
+Classification Report:
+                            precision    recall  f1-score   support
+
+                    BENIGN     0.9786    0.9600    0.9692    208059
+             DoS GoldenEye     0.6079    0.5362    0.5698      2059
+                  DoS Hulk     0.8552    0.9760    0.9116     46215
+          DoS Slowhttptest     0.8576    0.7445    0.7971      1100
+             DoS slowloris     0.7520    0.4866    0.5909      1159
+               FTP-Patator     0.9885    0.4887    0.6540      1588
+                Heartbleed     0.0000    0.0000    0.0000         2
+               SSH-Patator     0.9134    0.4741    0.6242      1179
+  Web Attack � Brute Force     0.8000    0.0664    0.1227       301
+Web Attack � Sql Injection     0.0000    0.0000    0.0000         4
+          Web Attack � XSS     0.0000    0.0000    0.0000       130
+
+                  accuracy                         0.9499    261796
+                 macro avg     0.6139    0.4302    0.4763    261796
+              weighted avg     0.9514    0.9499    0.9486    261796
